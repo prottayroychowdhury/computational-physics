@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+# Optional acceleration for HW8/hw8q4.py: numba

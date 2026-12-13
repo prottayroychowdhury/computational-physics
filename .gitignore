@@ -1,0 +1,19 @@
+# Local metadata and Python environments
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+# External coursework data and generated outputs
+*.csv
+*.pkl
+*.npz
+*.png
+*.gif
+orbit_data/
+hello.txt
+goodbye.txt
+pitch.txt
+sunspots.txt
